@@ -1,7 +1,7 @@
 # Proyecto ML - Escenario 15: Predicción de Demanda Agrícola
 
 Estudiante: Liz Gabriela Candia Escobar
-Materia: LI22 - Proyecto ML + Exposición
+Materia: Tecnoligias Emergentes
 Dataset: climate_change_impact_on_agriculture_2024.csv (10,000 registros, 15 columnas)
 
 ## Estructura del Repositorio
